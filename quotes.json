@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-10-30",
-    "quote": "There are no second chances in life, except to feel remorse.",
-    "author": "Carlos Ruiz Zafon"
-  },
-  {
     "date": "2026-10-31",
     "quote": "Nothing is more creative...nor destructive...than a brilliant mind with a purpose.",
     "author": "Dan Brown"
@@ -148,5 +143,10 @@
     "date": "2026-11-28",
     "quote": "I find the best way to love someone is not to change them, but instead, help them reveal the greatest version of themselves.",
     "author": "Steve Maraboli"
+  },
+  {
+    "date": "2026-11-29",
+    "quote": "You don't earn loyalty in a day. You earn loyalty day-by-day.",
+    "author": "Jeffrey Gitomer"
   }
 ]
