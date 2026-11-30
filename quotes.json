@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-10-31",
-    "quote": "Nothing is more creative...nor destructive...than a brilliant mind with a purpose.",
-    "author": "Dan Brown"
-  },
-  {
     "date": "2026-11-01",
     "quote": "When I let go of what I am, I become what I might be.",
     "author": "Lao Tzu"
@@ -148,5 +143,10 @@
     "date": "2026-11-29",
     "quote": "You don't earn loyalty in a day. You earn loyalty day-by-day.",
     "author": "Jeffrey Gitomer"
+  },
+  {
+    "date": "2026-12-01",
+    "quote": "We suffer more often in imagination than in reality.",
+    "author": "Seneca"
   }
 ]
