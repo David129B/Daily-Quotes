@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-11-02",
-    "quote": "If you throw away all thoughts of attainment, you will then come to see the real purpose of your quest.",
-    "author": "Seungsahn"
-  },
-  {
     "date": "2026-11-03",
     "quote": "Don't be pushed around by the fears in your mind. Be led by the dreams in your heart.",
     "author": "Roy T. Bennett"
@@ -148,5 +143,10 @@
     "date": "2026-12-02",
     "quote": "Life is either a daring adventure, or nothing.",
     "author": "Helen Keller"
+  },
+  {
+    "date": "2026-12-03",
+    "quote": "If I have seen further than others, it is by standing upon the shoulders of giants.",
+    "author": "Isaac Newton"
   }
 ]
