@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-11-04",
-    "quote": "Nothing can dim the light which shines from within.",
-    "author": "Maya Angelou"
-  },
-  {
     "date": "2026-11-05",
     "quote": "The best way to predict the future is to create it.",
     "author": "Colin R. Davis"
@@ -148,5 +143,10 @@
     "date": "2026-12-04",
     "quote": "Time flies whether you are having fun or not.",
     "author": "Mary Engelbreit"
+  },
+  {
+    "date": "2026-12-05",
+    "quote": "Today I begin a new life. I will greet this day with love in my heart.",
+    "author": "Og Mandino"
   }
 ]
