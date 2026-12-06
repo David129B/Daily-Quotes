@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-11-05",
-    "quote": "The best way to predict the future is to create it.",
-    "author": "Colin R. Davis"
-  },
-  {
     "date": "2026-11-06",
     "quote": "Success is not what you do when you are on top.  Success is how high you bounce when you hit the bottom.",
     "author": "Sonia Ricotti"
@@ -148,5 +143,10 @@
     "date": "2026-12-05",
     "quote": "Today I begin a new life. I will greet this day with love in my heart.",
     "author": "Og Mandino"
+  },
+  {
+    "date": "2026-12-06",
+    "quote": "Genius is one percent inspiration and ninety-nine percent perspiration.",
+    "author": "Thomas Edison"
   }
 ]
