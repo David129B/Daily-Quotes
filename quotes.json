@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-11-07",
-    "quote": "Anything you may hold firmly in your imagination can be yours.",
-    "author": "William James"
-  },
-  {
     "date": "2026-11-08",
     "quote": "If we will be quiet and ready enough, we shall find compensation in every disappointment.",
     "author": "Henry David Thoreau"
@@ -148,5 +143,10 @@
     "date": "2026-12-08",
     "quote": "Genius is one percent inspiration and ninety-nine percent perspiration.",
     "author": "Thomas Edison"
+  },
+  {
+    "date": "2026-12-09",
+    "quote": "Nothing you do is going to matter that much in the long run. Don't take yourself so seriously.",
+    "author": "Naval Ravikant"
   }
 ]
