@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-11-12",
-    "quote": "The secret of life is to fall seven times and to get up eight times.",
-    "author": "Paulo Coelho"
-  },
-  {
     "date": "2026-11-13",
     "quote": "Heaven is right where you are standing.",
     "author": "Morihei Ueshiba"
@@ -148,5 +143,10 @@
     "date": "2026-12-13",
     "quote": "Genius is one percent inspiration and ninety-nine percent perspiration.",
     "author": "Thomas Edison"
+  },
+  {
+    "date": "2026-12-14",
+    "quote": "The smallest act of kindness is worth more than the greatest intention.",
+    "author": "Kahlil Gibran"
   }
 ]
