@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-11-15",
-    "quote": "There are no shortcuts to any place worth going.",
-    "author": "Beverly Sills"
-  },
-  {
     "date": "2026-11-16",
     "quote": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
     "author": "Winston Churchill"
@@ -148,5 +143,10 @@
     "date": "2026-12-16",
     "quote": "Better to light a candle than to curse the darkness.",
     "author": "Chinese Proverb"
+  },
+  {
+    "date": "2026-12-17",
+    "quote": "The more something threatens your identity, the more you will avoid it.",
+    "author": "Mark Manson"
   }
 ]
