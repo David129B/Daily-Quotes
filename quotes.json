@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-11-14",
-    "quote": "Keep true. Never be ashamed of doing right. Decide what you think is right and stick to it.",
-    "author": "George Eliot"
-  },
-  {
     "date": "2026-11-15",
     "quote": "There are no shortcuts to any place worth going.",
     "author": "Beverly Sills"
@@ -148,5 +143,10 @@
     "date": "2026-12-15",
     "quote": "Never to suffer would never to have been blessed.",
     "author": "Edgar Allan Poe"
+  },
+  {
+    "date": "2026-12-16",
+    "quote": "Better to light a candle than to curse the darkness.",
+    "author": "Chinese Proverb"
   }
 ]
