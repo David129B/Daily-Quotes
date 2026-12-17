@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-11-16",
-    "quote": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
-    "author": "Winston Churchill"
-  },
-  {
     "date": "2026-11-17",
     "quote": "Argue for your limitations and sure enough, they're yours.",
     "author": "Richard Bach"
@@ -148,5 +143,10 @@
     "date": "2026-12-17",
     "quote": "The more something threatens your identity, the more you will avoid it.",
     "author": "Mark Manson"
+  },
+  {
+    "date": "2026-12-17",
+    "quote": "Sometimes your joy is the source of your smile, but sometimes your smile can be the source of your joy.",
+    "author": "Thich Nhat Hanh"
   }
 ]
