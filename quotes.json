@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-11-17",
-    "quote": "Argue for your limitations and sure enough, they're yours.",
-    "author": "Richard Bach"
-  },
-  {
     "date": "2026-11-18",
     "quote": "Genius is one percent inspiration and ninety-nine percent perspiration.",
     "author": "Thomas Edison"
@@ -148,5 +143,10 @@
     "date": "2026-12-17",
     "quote": "Sometimes your joy is the source of your smile, but sometimes your smile can be the source of your joy.",
     "author": "Thich Nhat Hanh"
+  },
+  {
+    "date": "2026-12-18",
+    "quote": "Don't let someone elses. opinion become your reality.",
+    "author": "Les Brown"
   }
 ]
