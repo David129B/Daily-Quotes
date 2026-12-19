@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-11-18",
-    "quote": "Genius is one percent inspiration and ninety-nine percent perspiration.",
-    "author": "Thomas Edison"
-  },
-  {
     "date": "2026-11-19",
     "quote": "Genius is one percent inspiration and ninety-nine percent perspiration.",
     "author": "Thomas Edison"
@@ -148,5 +143,10 @@
     "date": "2026-12-18",
     "quote": "Don't let someone elses. opinion become your reality.",
     "author": "Les Brown"
+  },
+  {
+    "date": "2026-12-19",
+    "quote": "Those who are easily shocked should be shocked more often.",
+    "author": "Mae West"
   }
 ]
