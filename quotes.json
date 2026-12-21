@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-11-20",
-    "quote": "Genius is one percent inspiration and ninety-nine percent perspiration.",
-    "author": "Thomas Edison"
-  },
-  {
     "date": "2026-11-21",
     "quote": "He who cannot be a good follower cannot be a good leader.",
     "author": "Aristotle"
@@ -148,5 +143,10 @@
     "date": "2026-12-20",
     "quote": "Do something worth remembering.",
     "author": "Elvis Presley"
+  },
+  {
+    "date": "2026-12-21",
+    "quote": "Genius is one percent inspiration and ninety-nine percent perspiration.",
+    "author": "Thomas Edison"
   }
 ]
