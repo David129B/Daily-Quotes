@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-11-21",
-    "quote": "He who cannot be a good follower cannot be a good leader.",
-    "author": "Aristotle"
-  },
-  {
     "date": "2026-11-22",
     "quote": "Learn from the rejection and turn it into an opportunity!",
     "author": "Mary Engelbreit"
@@ -146,6 +141,11 @@
   },
   {
     "date": "2026-12-21",
+    "quote": "Genius is one percent inspiration and ninety-nine percent perspiration.",
+    "author": "Thomas Edison"
+  },
+  {
+    "date": "2026-12-22",
     "quote": "Genius is one percent inspiration and ninety-nine percent perspiration.",
     "author": "Thomas Edison"
   }
