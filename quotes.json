@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-11-24",
-    "quote": "Life is the dancer and you are the dance.",
-    "author": "Eckhart Tolle"
-  },
-  {
     "date": "2026-11-25",
     "quote": "It is the mark of an educated mind to be able to entertain a thought without accepting it.",
     "author": "Aristotle"
@@ -148,5 +143,10 @@
     "date": "2026-12-23",
     "quote": "Never trust he who trusts everyone.",
     "author": "Carlos Ruiz Zafon"
+  },
+  {
+    "date": "2026-12-24",
+    "quote": "It is better to fail in originality than to succeed in imitation.",
+    "author": "Herman Melville"
   }
 ]
