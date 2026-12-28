@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "quote": "Words have no power to impress the mind without the exquisite horror of their reality.",
-    "author": "Edgar Allan Poe"
-  },
-  {
     "date": "2026-11-28",
     "quote": "I find the best way to love someone is not to change them, but instead, help them reveal the greatest version of themselves.",
     "author": "Steve Maraboli"
@@ -148,5 +143,10 @@
     "date": "2026-12-27",
     "quote": "What you are afraid of is never as bad as what you imagine. The fear you let build up in your mind is worse than the situation that actually exists.",
     "author": "Spencer Johnson"
+  },
+  {
+    "date": "2026-12-29",
+    "quote": "Beauty is not in the face; beauty is a light in the heart.",
+    "author": "Kahlil Gibran"
   }
 ]
