@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-11-29",
-    "quote": "You don't earn loyalty in a day. You earn loyalty day-by-day.",
-    "author": "Jeffrey Gitomer"
-  },
-  {
     "date": "2026-12-01",
     "quote": "We suffer more often in imagination than in reality.",
     "author": "Seneca"
@@ -148,5 +143,10 @@
     "date": "2026-12-29",
     "quote": "In three words I can sum up everything I've learned about life: it goes on.",
     "author": "Robert Frost"
+  },
+  {
+    "date": "2026-12-30",
+    "quote": "People think about what they don't want and attract more of the same.",
+    "author": "Unknown"
   }
 ]
